@@ -1,0 +1,16 @@
+Datasets used in the CN6005 Artificial Intelligence coursework
+
+Task 1: Image Classification
+Skin Cancer ISIC (9 classes, 2,357 images of skin lesions)
+https://www.kaggle.com/datasets/nodoubttome/skin-cancer9-classesisic
+Not downloaded manually. The notebook accesses it directly from Kaggle using kagglehub.
+
+Task 2: Text Mining and Clustering
+Consumer Reviews of Amazon Products (Datafiniti)
+https://www.kaggle.com/datasets/datafiniti/consumer-reviews-of-amazon-products
+The notebook uses the file 1429_1.csv from this dataset, uploaded to the Colab session.
+
+Task 3: AI Agent
+No external dataset. The knowledge base of 23 books is written inside the notebook.
+The Qwen2.5-1.5B-Instruct model is downloaded from Hugging Face when the notebook runs:
+https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
